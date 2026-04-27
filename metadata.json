@@ -1,0 +1,8 @@
+{
+  "name": "Auto-Scan AI",
+  "description": "Professional-grade automotive diagnostic and maintenance platform featuring interactive engine mapping and AI-driven technical support.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
